@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Web Template - CodeCanyon</title>
+    <meta name="description" content="Plantilla web ultimate responsive per a empreses i agències. Inclou testimonis, preus, blog, lightbox, maps i més.">
+    <meta name="keywords" content="plantilla web, responsive, enterprise, agency, HTML5, Tailwind CSS, PHP">
+    <meta name="author" content="[El teu nom]">
+    <!-- Schema.org markup per SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Ultimate Web Template",
+        "url": "https://www.example.com"
+    }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+</head>
+<body class="font-['Inter'] text-gray-800 bg-gray-50 dark:bg-gray-900 dark:text-gray-200 transition-colors">
+    <!-- Toggle tema fosc/clar -->
+    <button id="theme-toggle" class="fixed top-4 right-4 z-50 bg-gray-200 dark:bg-gray-700 p-2 rounded-full" aria-label="Canviar tema">🌙</button>
+
+    <!-- Capçalera amb navegació -->
+    <header class="bg-white dark:bg-gray-800 shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto flex items-center justify-between py-4 px-6">
+            <div class="text-3xl font-bold text-blue-600">Ultimate</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-blue-600 transition-colors" aria-label="Inici">Inici</a>
+                <a href="#about" class="hover:text-blue-600 transition-colors" aria-label="Sobre nosaltres">Sobre</a>
+                <a href="#services" class="hover:text-blue-600 transition-colors" aria-label="Serveis">Serveis</a>
+                <a href="#portfolio" class="hover:text-blue-600 transition-colors" aria-label="Portafoli">Portafoli</a>
+                <a href="#testimonials" class="hover:text-blue-600 transition-colors" aria-label="Testimonis">Testimonis</a>
+                <a href="#pricing" class="hover:text-blue-600 transition-colors" aria-label="Preus">Preus</a>
+                <a href="#blog" class="hover:text-blue-600 transition-colors" aria-label="Blog">Blog</a>
+                <a href="#contact" class="hover:text-blue-600 transition-colors" aria-label="Contacte">Contacte</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden focus:outline-none" aria-label="Obrir menú mòbil">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-800 shadow-md">
+            <a href="#home" class="block py-2 px-4 hover:bg-gray-100 dark:hover:bg-gray-700" aria-label="Inici">Inici</a>
+            <a href="#about" class="block py-2 px-4 hover:bg-gray-100 dark:hover:bg-gray-700" aria-label="Sobre nosaltres">Sobre</a>
+            <a href="#services" class="block py-2 px-4 hover:bg-gray-100 dark:hover:bg-gray-700" aria-label="Serveis">Serveis</a>
+            <a href="#portfolio" class="block py-2 px-4 hover:bg-gray-100 dark:hover:bg-gray-700" aria-label="Portafoli">Portafoli</a>
+            <a href="#testimonials" class="block py-2 px-4 hover:bg-gray-100 dark:hover:bg-gray-700" aria-label="Testimonis">Testimonis</a>
+            <a href="#pricing" class="block py-2 px-4 hover:bg-gray-100 dark:hover:bg-gray-700" aria-label="Preus">Preus</a>
+            <a href="#blog" class="block py-2 px-4 hover:bg-gray-100 dark:hover:bg-gray-700" aria-label="Blog">Blog</a>
+            <a href="#contact" class="block py-2 px-4 hover:bg-gray-100 dark:hover:bg-gray-700" aria-label="Contacte">Contacte</a>
+        </div>
+    </header>
+
+    <!-- Secció Hero -->
+    <section id="home" class="relative bg-cover bg-center py-32" style="background-image: url('assets/img/hero-bg.jpg');">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="container mx-auto text-center text-white relative z-10" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">Lloc web ultimate</h1>
+            <p class="text-xl md:text-2xl mb-8">Disseny premium amb tot el que necessites per destacar en el mercat digital.</p>
+            <a href="#contact" class="bg-blue-600 text-white font-semibold py-3 px-8 rounded-full hover:bg-blue-700 transition-colors">Comença ara</a>
+        </div>
+    </section>
+
+    <!-- Secció Sobre -->
+    <section id="about" class="py-20 bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">Sobre Nosaltres</h2>
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <p class="text-lg text-gray-600 dark:text-gray-300">Equip expert en disseny i desenvolupament. Aquesta plantilla inclou tot per escalar el teu negoci.</p>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="assets/img/project1.jpg" alt="Sobre nosaltres" class="w-full rounded-lg shadow-lg lazy" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secció Serveis -->
+    <section id="services" class="py-20 bg-gray-100 dark:bg-gray-700">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">Els nostres serveis</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-2xl font-semibold mb-4">Disseny Web</h3>
+                    <p class="text-gray-600 dark:text-gray-300">Dissenys personalitzats i responsius.</p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl font-semibold mb-4">Desenvolupament</h3>
+                    <p class="text-gray-600 dark:text-gray-300">Codis robusts i escalables.</p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-2xl font-semibold mb-4">SEO & Marketing</h3>
+                    <p class="text-gray-600 dark:text-gray-300">Optimització per motors de cerca.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secció Portafoli amb lightbox -->
+    <section id="portfolio" class="py-20 bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">Portafoli</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="assets/img/project1.jpg" class="portfolio-card block" data-fancybox="portfolio" data-aos="zoom-in">
+                    <img src="assets/img/project1.jpg" alt="Projecte 1" class="w-full h-64 object-cover rounded-lg lazy" loading="lazy">
+                    <div class="p-4 overlay">
+                        <h3 class="text-xl font-semibold mb-2">Projecte 1</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Descripció del projecte.</p>
+                    </div>
+                </a>
+                <a href="assets/img/project2.jpg" class="portfolio-card block" data-fancybox="portfolio" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/img/project2.jpg" alt="Projecte 2" class="w-full h-64 object-cover rounded-lg lazy" loading="lazy">
+                    <div class="p-4 overlay">
+                        <h3 class="text-xl font-semibold mb-2">Projecte 2</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Un altre projecte destacat.</p>
+                    </div>
+                </a>
+                <a href="assets/img/project3.jpg" class="portfolio-card block" data-fancybox="portfolio" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/img/project3.jpg" alt="Projecte 3" class="w-full h-64 object-cover rounded-lg lazy" loading="lazy">
+                    <div class="p-4 overlay">
+                        <h3 class="text-xl font-semibold mb-2">Projecte 3</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Treball final.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secció Testimonis -->
+    <section id="testimonials" class="py-20 bg-gray-100 dark:bg-gray-700">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">Què diuen els clients</h2>
+            <div id="testimonials-carousel" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-6">
+                <div class="testimonial-card min-w-full md:min-w-[50%] snap-center bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up">
+                    <img src="assets/img/testimonial1.jpg" alt="Client 1" class="w-16 h-16 rounded-full mx-auto mb-4">
+                    <p class="text-gray-600 dark:text-gray-300 italic mb-4">"Excel·lent plantilla!"</p>
+                    <h4 class="font-semibold">Client 1</h4>
+                </div>
+                <div class="testimonial-card min-w-full md:min-w-[50%] snap-center bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up">
+                    <img src="assets/img/testimonial2.jpg" alt="Client 2" class="w-16 h-16 rounded-full mx-auto mb-4">
+                    <p class="text-gray-600 dark:text-gray-300 italic mb-4">"Recomanat al 100%."</p>
+                    <h4 class="font-semibold">Client 2</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secció Preus -->
+    <section id="pricing" class="py-20 bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">Els nostres plans</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center" data-aos="fade-up">
+                    <h3 class="text-2xl font-semibold mb-4">Bàsic</h3>
+                    <p class="text-3xl font-bold text-blue-600 mb-4">$19</p>
+                    <ul class="mb-6">
+                        <li>Plantilla base</li>
+                        <li>Suport 3 mesos</li>
+                    </ul>
+                    <button class="bg-blue-600 text-white py-2 px-6 rounded">Comprar</button>
+                </div>
+                <div class="bg-blue-600 text-white p-6 rounded-lg shadow-lg text-center relative" data-aos="fade-up" data-aos-delay="100">
+                    <span class="absolute -top-2 left-1/2 transform -translate-x-1/2 bg-white text-blue-600 px-4 py-1 rounded-full text-sm font-bold">Recomanat</span>
+                    <h3 class="text-2xl font-semibold mb-4">Premium</h3>
+                    <p class="text-3xl font-bold mb-4">$49</p>
+                    <ul class="mb-6">
+                        <li>Totes les funcionalitats</li>
+                        <li>Suport 12 mesos</li>
+                    </ul>
+                    <button class="bg-white text-blue-600 py-2 px-6 rounded">Comprar</button>
+                </div>
+                <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl font-semibold mb-4">Enterprise</h3>
+                    <p class="text-3xl font-bold text-blue-600 mb-4">$99</p>
+                    <ul class="mb-6">
+                        <li>Personalització total</li>
+                        <li>Suport il·limitat</li>
+                    </ul>
+                    <button class="bg-blue-600 text-white py-2 px-6 rounded">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secció Blog -->
+    <section id="blog" class="py-20 bg-gray-100 dark:bg-gray-700">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">Últimes notícies</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <article class="bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-hidden" data-aos="fade-up">
+                    <img src="assets/img/blog1.jpg" alt="Article 1" class="w-full h-48 object-cover lazy" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Títol article 1</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Resum breu...</p>
+                    </div>
+                </article>
+                <!-- Afegeix més articles si cal -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Secció Contacte amb Mapa -->
+    <section id="contact" class="py-20 bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">Contacte</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <form action="assets/php/contact.php" method="POST" data-aos="fade-up">
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-700 dark:text-gray-300 mb-2">Nom</label>
+                        <input type="text" id="name" name="name" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 dark:bg-gray-700" placeholder="El teu nom" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-700 dark:text-gray-300 mb-2">Correu</label>
+                        <input type="email" id="email" name="email" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 dark:bg-gray-700" placeholder="El teu correu" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-700 dark:text-gray-300 mb-2">Missatge</label>
+                        <textarea id="message" name="message" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 dark:bg-gray-700" rows="5" placeholder="El teu missatge" required></textarea>
+                    </div>
+                    <button type="submit" class="bg-blue-600 text-white font-semibold py-3 px-8 rounded-full hover:bg-blue-700">Enviar</button>
+                </form>
+                <div data-aos="fade-up">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.142299999999!2d2.173!3d41.385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2c4d4b8b8b8b%3A0x1234567890abcdef!2sBarcelona!5e0!3m2!1sca!2ses!4v1234567890" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <!-- Newsletter -->
+            <div class="mt-12 text-center" data-aos="fade-up">
+                <h3 class="text-2xl font-semibold mb-4">Subscriu-te al newsletter</h3>
+                <form action="assets/php/newsletter.php" method="POST" class="max-w-md mx-auto">
+                    <input type="email" name="email" placeholder="El teu correu" class="w-full p-3 border rounded-l-lg dark:bg-gray-700" required>
+                    <button type="submit" class="bg-blue-600 text-white p-3 rounded-r-lg">Subscriu-te</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Peu de pàgina -->
+    <footer class="bg-gray-900 dark:bg-gray-900 text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="mb-4">&copy; 2025 Ultimate Web Template. Tots els drets reservats.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="hover:text-blue-400" aria-label="Facebook">FB</a>
+                <a href="#" class="hover:text-blue-400" aria-label="Twitter">TW</a>
+                <a href="#" class="hover:text-blue-400" aria-label="LinkedIn">LI</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>

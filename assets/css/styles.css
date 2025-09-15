@@ -1,0 +1,42 @@
+/* Estils personalitzats */
+:root {
+    --primary-color: #3b82f6;
+}
+.dark {
+    --primary-color: #60a5fa;
+}
+.hero-bg {
+    background: linear-gradient(to right, #1e3a8a, #3b82f6);
+}
+.portfolio-card {
+    position: relative;
+    overflow: hidden;
+}
+.portfolio-card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+.portfolio-card:hover .overlay {
+    opacity: 1;
+}
+.testimonial-card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+.lazy {
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+.lazy.loaded {
+    opacity: 1;
+}
